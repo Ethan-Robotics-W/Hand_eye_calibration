@@ -1,0 +1,14 @@
+# Camera calibration parameters
+rms_error: 0.243728904708
+image_size: 1920 1080
+fps: 30
+checkerboard_inner_corners: 17 17
+square_size_mm: 25
+
+camera_matrix:
+1347.16920972 0 958.781799772
+0 1347.96147444 568.752664975
+0 0 1
+
+dist_coeffs:
+0.108481633993 -0.294941461562 0.00122377720923 -0.000129641235147 0.217454960385

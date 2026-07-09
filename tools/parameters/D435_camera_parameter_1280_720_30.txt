@@ -1,0 +1,42 @@
+# Intel RealSense camera parameters
+# generated_at: 2026-06-23T13:54:36
+
+device:
+  name: Intel RealSense D435
+  serial_number: 317622073676
+  firmware_version: 5.13.0.55
+
+stream:
+  type: color
+  format: format.bgr8
+  fps: 30
+
+height: 720
+width: 1280
+distortion_model: inverse_brown_conrady
+realsense_distortion_model: inverse_brown_conrady
+
+D:
+  [0, 0, 0, 0, 0]
+
+K:
+    907.222045898, 0, 639.373718262
+    0, 905.873046875, 377.57208252
+    0, 0, 1
+
+R:
+    1, 0, 0
+    0, 1, 0
+    0, 0, 1
+
+P:
+    907.222045898, 0, 639.373718262, 0
+    0, 905.873046875, 377.57208252, 0
+    0, 0, 1, 0
+
+intrinsics:
+  fx: 907.222045898
+  fy: 905.873046875
+  cx: 639.373718262
+  cy: 377.57208252
+  coeffs: [0.0, 0.0, 0.0, 0.0, 0.0]

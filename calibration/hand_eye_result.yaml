@@ -1,0 +1,87 @@
+description: camera pose relative to robot tool for eye-in-hand calibration
+method: cv2.CALIB_HAND_EYE_TSAI
+pose_source: joint_file_fk
+data_dir: E:\TJ_FX_ROBOT_CONTRL_SDK-master\TJ_hand_eye_calibration_6.26\eye_hand_data\manual_20260626_1
+config_path: null
+joints_file: E:\TJ_FX_ROBOT_CONTRL_SDK-master\TJ_hand_eye_calibration_6.26\eye_hand_data\manual_20260626_1\joint_angle_data.txt
+sample_count: 24
+image_indices:
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+- 20
+- 21
+- 22
+- 23
+- 24
+robot_translation_scale: 0.001
+rotation_matrix:
+- - 0.03843508519233485
+  - 0.9910400236769449
+  - 0.12791565852802625
+- - -0.9991869605073377
+  - 0.03967536268447691
+  - -0.007161253239726842
+- - -0.01217218872537864
+  - -0.12753641466756027
+  - 0.9917591949437011
+translation_vector:
+- -0.1265456971769202
+- 0.04158036807902459
+- -0.0010359642408004502
+quaternion_xyzw:
+- -0.041834577696437523
+- 0.04868542530481008
+- -0.6916734683119791
+- 0.7193520770145369
+hand_eye_matrix:
+- - 0.03843508519233485
+  - 0.9910400236769449
+  - 0.12791565852802625
+  - -0.1265456971769202
+- - -0.9991869605073377
+  - 0.03967536268447691
+  - -0.007161253239726842
+  - 0.04158036807902459
+- - -0.01217218872537864
+  - -0.12753641466756027
+  - 0.9917591949437011
+  - -0.0010359642408004502
+- - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+camera_matrix:
+- - 900.1771927
+  - 0.0
+  - 637.956131881
+- - 0.0
+  - 900.936760487
+  - 378.310219746
+- - 0.0
+  - 0.0
+  - 1.0
+dist_coeffs:
+- 0.113923570153
+- -0.333474238892
+- 0.000997430085298
+- 0.000118223980444
+- 0.269380337985
+robot_tool_pose_csv: E:\TJ_FX_ROBOT_CONTRL_SDK-master\TJ_hand_eye_calibration_6.26\calibration\RobotToolPose.csv
+hand_eye_matrix_csv: E:\TJ_FX_ROBOT_CONTRL_SDK-master\TJ_hand_eye_calibration_6.26\calibration\HandEyeMatrix.csv
